@@ -1,0 +1,21 @@
+# IDE
+.idea/
+.vscode/
+
+# Env
+.env
+
+# Go build artifacts
+bin/
+dist/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace/cache artifacts
+go.work
+go.work.sum
