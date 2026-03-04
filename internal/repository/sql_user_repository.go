@@ -128,6 +128,7 @@ func (r *SQLUserRepository) TransferBalanceTx(ctx context.Context, fromUserID, t
 
 	tx, err := r.db.BeginTx(ctx, &sql.TxOptions{Isolation: sql.LevelSerializable})
 	if err != nil {
+
 		return err
 	}
 
